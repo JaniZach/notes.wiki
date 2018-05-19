@@ -1,2 +1,2 @@
-# 技术笔记
+# Technical notes
 share my inspiration
